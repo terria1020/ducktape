@@ -28,12 +28,13 @@ cd herdr-plugin
 
 `install.sh` is idempotent — safe to run twice:
 
-1. Installs the `opencode`, `hermes` and `codex` integrations, only when not
-   already `current`.
-2. Links the plugin once (`herdr plugin link .`) and enables it.
-3. Adds the F10 keybinding to `~/.config/herdr/config.toml` inside a
+1. Links the plugin once (`herdr plugin link .`) and enables it.
+2. Adds the F10 keybinding to `~/.config/herdr/config.toml` inside a
    `# ducktape` / `# /ducktape` marker block (added only once) and reloads
    the config.
+
+Agent integrations (`herdr integration install …`) are not installed here —
+ducktape just uses whatever Herdr already recognises.
 
 Verify:
 
