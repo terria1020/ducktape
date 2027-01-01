@@ -1,0 +1,12 @@
+id = "ducktape"
+name = "ducktape"
+version = "0.3.0"
+min_herdr_version = "0.9.0"
+description = "F10 cycles Herdr-recognised agents — no tmux, no state"
+platforms = ["macos", "linux"]
+
+[[actions]]
+id = "cycle"
+title = "Cycle recognised agents"
+contexts = ["workspace"]
+command = ["python3", "ducktape.py", "cycle"]
